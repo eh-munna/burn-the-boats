@@ -1,3 +1,4 @@
-import { moduleCheck } from './config-module.js';
-
-console.log(moduleCheck('hello'));
+import('./encapsulation.js');
+import('./inheritance.js');
+import('./polymorphism.js');
+import('./utilities.js');
