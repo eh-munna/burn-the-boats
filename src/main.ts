@@ -1,4 +1,11 @@
-import('./encapsulation.js');
-import('./inheritance.js');
-import('./polymorphism.js');
-import('./utilities.js');
+const message = 'Burn The Boats';
+
+console.log(message);
+
+if (typeof document !== 'undefined') {
+  const heading = document.querySelector('h1');
+
+  if (heading) {
+    heading.textContent = message;
+  }
+}
