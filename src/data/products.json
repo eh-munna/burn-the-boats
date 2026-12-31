@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 999.99,
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Wireless Mouse",
+    "price": 25.5,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "price": 79.0,
+    "inStock": false
+  },
+  {
+    "id": 4,
+    "name": "USB-C Hub",
+    "price": 39.95,
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "27-inch Monitor",
+    "price": 249.0,
+    "inStock": true
+  }
+]

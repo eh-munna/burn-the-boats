@@ -1,11 +1,19 @@
-const message = 'Burn The Boats';
+import {
+  createServer,
+  IncomingMessage,
+  Server,
+  ServerResponse,
+} from 'node:http';
+import { routeHandler } from './routes/route.js';
 
-console.log(message);
+const body = 'Hello Server!';
 
-if (typeof document !== 'undefined') {
-  const heading = document.querySelector('h1');
+const server: Server = createServer(
+  (req: IncomingMessage, res: ServerResponse) => {
+    routeHandler(req, res);
+  },
+);
 
-  if (heading) {
-    heading.textContent = message;
-  }
-}
+server.listen(4000, () => {
+  console.log('Server is running on http://localhost:4000');
+});
